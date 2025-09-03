@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Solicita tu Presupuesto - Ducati</title>
+  <link rel="stylesheet" href="../css/style.css"> 
+</head>
+<body>
+  <header class="presupuesto">
+
+    <!-- opciones de menu en la pagina -->
+    <nav class="nav-bar">
+      <ul>
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="modelos.html">Modelos</a></li>
+        <li><a href="presupuesto.html" class="active">Presupuesto</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+    <div class="hero-content">
+      <h1>Solicita tu Presupuesto</h1>
+      <p>Queremos ayudarte a encontrar tu próxima Ducati</p>
+    </div>
+  </header>
+
+  <!-- formulario -->
+  <main>
+    <section class="formulario">
+      <h2 class="nora">Formulario de Presupuesto</h2>
+      <form id="formPresupuesto">
+        
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre"
+          pattern="[A-Za-zÁÉÍÓÚáéíóúÑñ\s]{2,50}"
+          title="Introduce un nombre válido (solo letras y espacios, entre 2 y 50 caracteres)." 
+          required>
+
+        <label for="email">Email:</label>
+        <input type="text" id="email" name="email"
+          pattern="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[A-Za-z]{2,}"
+          title="Introduce un correo válido (ej: ejemplo@dominio.com)." 
+          required>
+
+        <label for="telefono">Teléfono:</label>
+        <input type="tel" id="telefono" name="telefono"
+          pattern="[0-9]{9}"
+          title="Introduce un teléfono válido de 9 dígitos." 
+          required>
+
+        <label for="info">Solicite más información:</label>
+        <input type="text" id="info" name="info"
+        pattern="^[A-Za-zÁÉÍÓÚáéíóúÑñ0-9\s.,!?¡¿-]{10,300}$"
+        title="El texto debe tener entre 10 y 300 caracteres. Se permiten letras, números y signos de puntuación básicos."
+        required>
+
+        <label>
+          <input type="checkbox" id="privacidad" required>
+          Acepto la <a href="politica-privacidad.html">política de privacidad</a>
+        </label>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- pie de pagina -->
+  <footer>
+    <p class="alto">&copy; 2025 Ducati Motorcycles. Todos los derechos reservados.</p>
+    <div>
+      <a class="instagram"
+         href="https://www.instagram.com/ducati/?hl=es"
+         target="_blank"
+         rel="noopener noreferrer">
+        <img class="social" src="../images/Instagram.png" alt="Instagram" width="500" height="500">
+      </a>
+
+      <a class="youtube"
+         href="https://www.youtube.com/@ducati"
+         target="_blank"
+         rel="noopener noreferrer">
+        <img class="social" src="../images/youtube.png" alt="YouTube" width="256" height="256">
+      </a>
+    </div>
+  </footer>
+</body>
+</html>
